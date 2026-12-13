@@ -3,167 +3,149 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LENCO — Liber Energy Contractor | Brand Catalog</title>
+  <title>LENCO — Showcase</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="intro-reveal" id="intro-reveal" aria-hidden="true">
-    <div class="intro-logo-wrap">
-      <svg class="intro-logo" viewBox="0 0 640 165" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LENCO — Liber Energy Contractor">
+  <!-- Opening Intro: Letter-by-letter writing -> Grow big -> Open site -->
+  <div class="intro-opener" id="intro-opener" aria-hidden="true">
+    <div class="intro-stage" id="intro-stage">
+      <svg class="intro-write-svg" viewBox="0 0 640 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LENCO — Liber Energy Contractor">
         <defs>
-          <linearGradient id="lencoBlueGrad" x1="40" y1="70" x2="450" y2="70" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#0A1D56"/>
-            <stop offset="50%" stop-color="#155CB5"/>
-            <stop offset="100%" stop-color="#2575D6"/>
+          <linearGradient id="introBlueGrad" x1="40" y1="70" x2="450" y2="70" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" class="intro-grad-start"/>
+            <stop offset="100%" class="intro-grad-end"/>
           </linearGradient>
         </defs>
-        <path d="M52 24V104C52 114 60 120 72 120H126C140 120 150 112 158 98L166 84C172 74 180 70 192 70H224" stroke="url(#lencoBlueGrad)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M168 34H232M168 110H232" stroke="url(#lencoBlueGrad)" stroke-width="20" stroke-linecap="round"/>
-        <path d="M266 116V28L334 116V28" stroke="url(#lencoBlueGrad)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M442 40C432 30 418 26 402 26C374 26 356 46 356 72C356 98 374 118 402 118C418 118 432 114 442 104" stroke="url(#lencoBlueGrad)" stroke-width="20" stroke-linecap="round"/>
-        <circle cx="516" cy="72" r="44" stroke="#7A1432" stroke-width="22"/>
-        <line x1="42" y1="134" x2="572" y2="134" stroke="#F0F4FA" stroke-width="2.5"/>
-        <text x="307" y="156" text-anchor="middle" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="500" letter-spacing="6">LIBER ENERGY CONTRACTOR</text>
+        <path class="write-path" data-order="1" d="M52 24V104C52 114 60 120 72 120H126C140 120 150 112 158 98L166 84C172 74 180 70 192 70H224" stroke="url(#introBlueGrad)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+        <path class="write-path" data-order="2" d="M168 34H232M168 110H232" stroke="url(#introBlueGrad)" stroke-width="18" stroke-linecap="round"/>
+        <path class="write-path" data-order="3" d="M266 116V28L334 116V28" stroke="url(#introBlueGrad)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+        <path class="write-path" data-order="4" d="M442 40C432 30 418 26 402 26C374 26 356 46 356 72C356 98 374 118 402 118C418 118 432 114 442 104" stroke="url(#introBlueGrad)" stroke-width="18" stroke-linecap="round"/>
+        <circle class="write-path intro-o-stroke" data-order="5" cx="516" cy="72" r="44" stroke="#7A1432" stroke-width="20"/>
+        <line class="write-path intro-rule-stroke" data-order="6" x1="42" y1="136" x2="572" y2="136" stroke="#0A1D56" stroke-width="3"/>
+        <text class="intro-sub-text" x="307" y="160" text-anchor="middle" fill="#0A1D56" font-family="Bricolage Grotesque, DM Sans, sans-serif" font-size="16" font-weight="600" letter-spacing="6">LIBER ENERGY CONTRACTOR</text>
       </svg>
-      <div class="intro-line"></div>
     </div>
   </div>
 
+  <!-- Minimal Header -->
   <header class="site-header">
     <div class="nav-inner">
-      <div class="brand-lockup">
-        <div class="brand-logo-pill">
-          <svg class="header-logo" viewBox="0 0 640 165" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LENCO — Liber Energy Contractor">
-            <path d="M52 24V104C52 114 60 120 72 120H126C140 120 150 112 158 98L166 84C172 74 180 70 192 70H224" stroke="url(#lencoBlueGrad)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M168 34H232M168 110H232" stroke="url(#lencoBlueGrad)" stroke-width="20" stroke-linecap="round"/>
-            <path d="M266 116V28L334 116V28" stroke="url(#lencoBlueGrad)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M442 40C432 30 418 26 402 26C374 26 356 46 356 72C356 98 374 118 402 118C418 118 432 114 442 104" stroke="url(#lencoBlueGrad)" stroke-width="20" stroke-linecap="round"/>
-            <circle cx="516" cy="72" r="44" stroke="#7A1432" stroke-width="22"/>
-            <line x1="42" y1="134" x2="572" y2="134" stroke="#F0F4FA" stroke-width="2.5"/>
-            <text x="307" y="156" text-anchor="middle" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="500" letter-spacing="6">LIBER ENERGY CONTRACTOR</text>
-          </svg>
-        </div>
-        <span class="brand-tag">Brand identity catalog</span>
+      <a href="#deck" class="brand-lockup" aria-label="LENCO Home">
+        <img src="logo-transparent.png" alt="LENCO" class="header-logo-img" />
+      </a>
+
+      <div class="nav-actions">
+        <button class="btn-secondary touch-ripple" id="theme-toggle" type="button" aria-label="Toggle color theme">
+          <svg id="theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg id="theme-icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <span id="theme-label">Dark</span>
+        </button>
       </div>
-      <button class="btn-outline" onclick="window.print()">Export PDF</button>
     </div>
   </header>
 
   <main>
-    <section class="editorial-hero">
-      <p class="hero-eyebrow hero-anim">Liber Energy Contractor, Tunisia</p>
-      <h1 class="hero-anim">Industrial contracting identity across field, fleet, and headquarters</h1>
-      <p class="hero-sub hero-anim">Scroll to inspect each application. Click any visual for full-screen zoom</p>
-    </section>
+    <!-- Interactive Visual Card Stack -->
+    <section class="deck-section" id="deck">
+      <div class="deck-wrapper">
+        <div class="card-stack" id="card-stack">
+          <div class="stack-card" data-idx="0"><img src="assets/ppe-vest-helmet.png" alt="LENCO 01" draggable="false" /></div>
+          <div class="stack-card" data-idx="1"><img src="assets/ppe-coverall-welding.png" alt="LENCO 02" draggable="false" /></div>
+          <div class="stack-card" data-idx="2"><img src="assets/ppe-management-polo.png" alt="LENCO 03" draggable="false" /></div>
+          <div class="stack-card" data-idx="3"><img src="assets/fleet-vehicles.png" alt="LENCO 04" draggable="false" /></div>
+          <div class="stack-card" data-idx="4"><img src="assets/hq-facade.png" alt="LENCO 05" draggable="false" /></div>
+          <div class="stack-card" data-idx="5"><img src="assets/office-stationery.png" alt="LENCO 06" draggable="false" /></div>
+          <div class="stack-card" data-idx="6"><img src="assets/corporate-swag.png" alt="LENCO 07" draggable="false" /></div>
+          <div class="stack-card" data-idx="7"><img src="assets/gift-executive-tech.jpg" alt="LENCO 08" draggable="false" /></div>
+          <div class="stack-card" data-idx="8"><img src="assets/gift-field-travel.jpg" alt="LENCO 09" draggable="false" /></div>
+          <div class="stack-card" data-idx="9"><img src="assets/gift-packaging-award.jpg" alt="LENCO 10" draggable="false" /></div>
+        </div>
 
-    <section class="split-section">
-      <div class="visual-zone">
-        <img src="assets/ppe-vest-helmet.png" alt="LENCO Site Vest and Engineer Helmet" />
-      </div>
-      <div class="slant-accent"></div>
-      <div class="caption-zone">
-        <div class="item-index">01</div>
-        <h2 class="item-title">Casque &amp; Gilet</h2>
-        <p class="item-caption">High-visibility field PPE</p>
-      </div>
-    </section>
-
-    <section class="split-section reverse">
-      <div class="visual-zone">
-        <img src="assets/ppe-coverall-welding.png" alt="LENCO Coverall and Welding Rig" />
-      </div>
-      <div class="slant-accent"></div>
-      <div class="caption-zone">
-        <div class="item-index">02</div>
-        <h2 class="item-title">Combinaison &amp; Soudure</h2>
-        <p class="item-caption">Flame-retardant workshop rig</p>
+        <div class="deck-controls">
+          <button class="btn-secondary touch-ripple" id="deck-prev" type="button">←</button>
+          <span class="deck-counter" id="deck-counter">01 / 10</span>
+          <button class="btn-primary magnetic-btn touch-ripple" id="deck-next" type="button">→</button>
+        </div>
       </div>
     </section>
 
-    <section class="split-section">
-      <div class="visual-zone">
-        <img src="assets/ppe-management-polo.png" alt="LENCO Management Polos and Lanyard" />
-      </div>
-      <div class="slant-accent"></div>
-      <div class="caption-zone">
-        <div class="item-index">03</div>
-        <h2 class="item-title">Polos Direction</h2>
-        <p class="item-caption">Embroidered maroon and navy</p>
-      </div>
-    </section>
-
-    <section class="split-section reverse">
-      <div class="visual-zone">
-        <img src="assets/fleet-vehicles.png" alt="LENCO Service Van and 4x4 Pickup" />
-      </div>
-      <div class="slant-accent"></div>
-      <div class="caption-zone">
-        <div class="item-index">04</div>
-        <h2 class="item-title">Flotte &amp; 4x4</h2>
-        <p class="item-caption">Service livery, lenco.com.tn</p>
-      </div>
-    </section>
-
-    <section class="split-section">
-      <div class="visual-zone">
-        <img src="assets/hq-facade.png" alt="LENCO Headquarters Facade" />
-      </div>
-      <div class="slant-accent"></div>
-      <div class="caption-zone">
-        <div class="item-index">05</div>
-        <h2 class="item-title">Siège Social</h2>
-        <p class="item-caption">3D illuminated facade signage</p>
-      </div>
-    </section>
-
-    <section class="split-section reverse">
-      <div class="visual-zone">
-        <img src="assets/office-stationery.png" alt="LENCO Executive Stationery Suite" />
-      </div>
-      <div class="slant-accent"></div>
-      <div class="caption-zone">
-        <div class="item-index">06</div>
-        <h2 class="item-title">Chemise à Rabats</h2>
-        <p class="item-caption">Embossed navy tender suite</p>
-      </div>
-    </section>
-
-    <section class="split-section">
-      <div class="visual-zone">
-        <img src="assets/corporate-swag.png" alt="LENCO Corporate Swag Kit" />
-      </div>
-      <div class="slant-accent"></div>
-      <div class="caption-zone">
-        <div class="item-index">07</div>
-        <h2 class="item-title">Coffret Corporate</h2>
-        <p class="item-caption">Laser-engraved executive kit</p>
+    <!-- Pure Visual Showcase Gallery -->
+    <section class="showcase-section" id="showcase">
+      <div class="showcase-list">
+        <article class="showcase-row surface-card" data-index="0">
+          <div class="row-visual clip-reveal-wrap" role="button" tabindex="0">
+            <img src="assets/ppe-vest-helmet.png" alt="LENCO 01" />
+          </div>
+        </article>
+        <article class="showcase-row surface-card" data-index="1">
+          <div class="row-visual clip-reveal-wrap" role="button" tabindex="0">
+            <img src="assets/ppe-coverall-welding.png" alt="LENCO 02" />
+          </div>
+        </article>
+        <article class="showcase-row surface-card" data-index="2">
+          <div class="row-visual clip-reveal-wrap" role="button" tabindex="0">
+            <img src="assets/ppe-management-polo.png" alt="LENCO 03" />
+          </div>
+        </article>
+        <article class="showcase-row surface-card" data-index="3">
+          <div class="row-visual clip-reveal-wrap" role="button" tabindex="0">
+            <img src="assets/fleet-vehicles.png" alt="LENCO 04" />
+          </div>
+        </article>
+        <article class="showcase-row surface-card" data-index="4">
+          <div class="row-visual clip-reveal-wrap" role="button" tabindex="0">
+            <img src="assets/hq-facade.png" alt="LENCO 05" />
+          </div>
+        </article>
+        <article class="showcase-row surface-card" data-index="5">
+          <div class="row-visual clip-reveal-wrap" role="button" tabindex="0">
+            <img src="assets/office-stationery.png" alt="LENCO 06" />
+          </div>
+        </article>
+        <article class="showcase-row surface-card" data-index="6">
+          <div class="row-visual clip-reveal-wrap" role="button" tabindex="0">
+            <img src="assets/corporate-swag.png" alt="LENCO 07" />
+          </div>
+        </article>
+        <article class="showcase-row surface-card" data-index="7">
+          <div class="row-visual clip-reveal-wrap" role="button" tabindex="0">
+            <img src="assets/gift-executive-tech.jpg" alt="LENCO 08" />
+          </div>
+        </article>
+        <article class="showcase-row surface-card" data-index="8">
+          <div class="row-visual clip-reveal-wrap" role="button" tabindex="0">
+            <img src="assets/gift-field-travel.jpg" alt="LENCO 09" />
+          </div>
+        </article>
+        <article class="showcase-row surface-card" data-index="9">
+          <div class="row-visual clip-reveal-wrap" role="button" tabindex="0">
+            <img src="assets/gift-packaging-award.jpg" alt="LENCO 10" />
+          </div>
+        </article>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    LENCO — Liber Energy Contractor, Tunisia
-  </footer>
-
+  <!-- Pure Visual Lightbox -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
     <div class="lightbox-dialog">
       <div class="lightbox-img-wrap">
         <img id="lb-img" src="" alt="" />
       </div>
       <div class="lightbox-footer">
-        <div class="lightbox-meta">
-          <h3 id="lb-title"></h3>
-          <p id="lb-desc"></p>
+        <div class="lightbox-controls">
+          <button class="btn-secondary touch-ripple" id="lb-prev" type="button">←</button>
+          <button class="btn-secondary touch-ripple" id="lb-next" type="button">→</button>
+          <button class="btn-primary touch-ripple" id="lb-close" type="button">✕</button>
         </div>
-        <button class="btn-outline" id="lb-close">Close</button>
       </div>
     </div>
   </div>
 
-  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="app.js"></script>
